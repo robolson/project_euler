@@ -1,4 +1,4 @@
-public class problem05
+public class euler_005
 {
 	public static void main(String[] args)
 	{

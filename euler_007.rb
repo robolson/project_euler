@@ -10,7 +10,7 @@
 
 
 # Fast solution ~1sec
-def get_primes(primes_needed)
+def first_x_primes(primes_needed)
   prev = []
   x = 1
   while true
@@ -18,10 +18,10 @@ def get_primes(primes_needed)
     max_p = Math.sqrt(x).truncate
     if !prev.find { |y| y <= max_p ? x % y == 0 : break }
       prev << x
-      break prev if prev.length == primes_needed
+      break(prev) if prev.length == primes_needed
     end
   end
 end
 
-puts get_primes(10001).last
+puts first_x_primes(10001).last
 
