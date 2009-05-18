@@ -2,14 +2,16 @@
 # 
 # Find the largest palindrome made from the product of two 3-digit numbers.
 
-nums = (1...1000).to_a
-nums.reverse!
 largest = 0
 
-nums.each do |a|
-  nums.each do |b|
-    prod = (a * b).to_s
-    largest = prod.to_i if prod.to_i > largest && prod == prod.reverse
+999.downto(100) do |a|
+  999.downto(a) do |b|
+    prod = a * b
+    if prod <= largest
+      break
+    elsif prod.to_s == prod.to_s.reverse
+      largest = prod
+    end
   end
 end
 puts largest
