@@ -1,3 +1,5 @@
+# TOO SLOW: Never found the solution
+
 def remove_tailing_zeros(num)
   while (num % 10 == 0)
     num /= 10

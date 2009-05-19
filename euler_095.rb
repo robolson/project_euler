@@ -36,18 +36,18 @@ HIGHEST_NUM = 1000000
 
 
 class << self
-	inline do |builder|
-		builder.c "
-			int process_magic(int i) {
+  inline do |builder|
+    builder.c "
+      int process_magic(int i) {
 
-      int j,k,l = 1;
+        int j,k,l = 1;
 
-      for (j = i / 2, k = 0 ; j > 1; j--)
-        if (! (i % j)) l += j;
-      return l;
+        for (j = i / 2, k = 0 ; j > 1; j--)
+          if (! (i % j)) l += j;
+            return l;
       }
-		"
-	end
+      "
+  end
 end
 
 # Uses the C code

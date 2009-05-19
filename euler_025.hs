@@ -5,3 +5,4 @@ fiblist = 0 : 1 : (zipWith (+) fiblist (tail fiblist))
 digitCount d = ceiling (logBase 10 d)
 
 firstWith1T = findIndex digitCount fiblist
+
