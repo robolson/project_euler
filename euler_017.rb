@@ -47,6 +47,4 @@ def get_word_representation num
   end
 end
 
-result = ""
-1.upto(1000) {|x| result += get_word_representation(x)}
-puts result.length
+puts (1..1000).inject(0) {|sum, x| sum += get_word_representation(x).length}
