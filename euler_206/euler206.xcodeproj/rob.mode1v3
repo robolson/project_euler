@@ -208,15 +208,13 @@
 		<dict>
 			<key>ChosenToolbarItems</key>
 			<array>
-				<string>active-target-popup</string>
-				<string>active-buildstyle-popup</string>
+				<string>active-combo-popup</string>
 				<string>action</string>
 				<string>NSToolbarFlexibleSpaceItem</string>
-				<string>buildOrClean</string>
-				<string>build-and-goOrGo</string>
+				<string>debugger-enable-breakpoints</string>
+				<string>build-and-go</string>
 				<string>com.apple.ide.PBXToolbarStopButton</string>
 				<string>get-info</string>
-				<string>toggle-editor</string>
 				<string>NSToolbarFlexibleSpaceItem</string>
 				<string>com.apple.pbx.toolbar.searchfield</string>
 			</array>
@@ -237,7 +235,6 @@
 						<array>
 							<string>1C37FBAC04509CD000000102</string>
 							<string>1C37FAAC04509CD000000102</string>
-							<string>1C08E77C0454961000C914BD</string>
 							<string>1C37FABC05509CD000000102</string>
 							<string>1C37FABC05539CD112110102</string>
 							<string>E2644B35053B69B200211256</string>
@@ -316,7 +313,7 @@
 								<key>PBXProjectModuleGUID</key>
 								<string>1CE0B20306471E060097A5F4</string>
 								<key>PBXProjectModuleLabel</key>
-								<string>NumberFinder.m</string>
+								<string>euler206.m</string>
 								<key>PBXSplitModuleInNavigatorKey</key>
 								<dict>
 									<key>Split0</key>
@@ -324,26 +321,17 @@
 										<key>PBXProjectModuleGUID</key>
 										<string>1CE0B20406471E060097A5F4</string>
 										<key>PBXProjectModuleLabel</key>
-										<string>NumberFinder.m</string>
+										<string>euler206.m</string>
 										<key>_historyCapacity</key>
 										<integer>0</integer>
 										<key>bookmark</key>
-										<string>D4C898120F295C170059989A</string>
+										<string>D4768722119296B30079853A</string>
 										<key>history</key>
 										<array>
 											<string>D45DC2A10F00D73300A54634</string>
-											<string>D4204B6F0F023E6600E8340C</string>
-											<string>D4C8980E0F295C170059989A</string>
-											<string>D4C8980F0F295C170059989A</string>
-										</array>
-										<key>prevStack</key>
-										<array>
-											<string>D45DC2A40F00D73300A54634</string>
-											<string>D45DC2A50F00D73300A54634</string>
-											<string>D45DC2A60F00D73300A54634</string>
-											<string>D45DC2AE0F00D73300A54634</string>
-											<string>D4C898100F295C170059989A</string>
-											<string>D4C898110F295C170059989A</string>
+											<string>D47686A2119147B20079853A</string>
+											<string>D4768700119294F30079853A</string>
+											<string>D476870A1192958B0079853A</string>
 										</array>
 									</dict>
 									<key>SplitCount</key>
@@ -355,14 +343,14 @@
 							<key>GeometryConfiguration</key>
 							<dict>
 								<key>Frame</key>
-								<string>{{0, 0}, {1072, 569}}</string>
+								<string>{{0, 0}, {1072, 566}}</string>
 								<key>RubberWindowFrame</key>
 								<string>0 59 1280 719 0 0 1280 778 </string>
 							</dict>
 							<key>Module</key>
 							<string>PBXNavigatorGroup</string>
 							<key>Proportion</key>
-							<string>569pt</string>
+							<string>566pt</string>
 						</dict>
 						<dict>
 							<key>ContentConfiguration</key>
@@ -375,14 +363,14 @@
 							<key>GeometryConfiguration</key>
 							<dict>
 								<key>Frame</key>
-								<string>{{0, 574}, {1072, 104}}</string>
+								<string>{{0, 571}, {1072, 107}}</string>
 								<key>RubberWindowFrame</key>
 								<string>0 59 1280 719 0 0 1280 778 </string>
 							</dict>
 							<key>Module</key>
 							<string>XCDetailModule</string>
 							<key>Proportion</key>
-							<string>104pt</string>
+							<string>107pt</string>
 						</dict>
 					</array>
 					<key>Proportion</key>
@@ -401,12 +389,14 @@
 			</array>
 			<key>TableOfContents</key>
 			<array>
-				<string>D4C898130F295C170059989A</string>
+				<string>D476866D119144500079853A</string>
 				<string>1CE0B1FE06471DED0097A5F4</string>
-				<string>D4C898140F295C170059989A</string>
+				<string>D476866E119144500079853A</string>
 				<string>1CE0B20306471E060097A5F4</string>
 				<string>1CE0B20506471E060097A5F4</string>
 			</array>
+			<key>ToolbarConfigUserDefaultsMinorVersion</key>
+			<string>2</string>
 			<key>ToolbarConfiguration</key>
 			<string>xcode.toolbar.config.defaultV3</string>
 		</dict>
@@ -537,7 +527,9 @@
 	<integer>5</integer>
 	<key>WindowOrderList</key>
 	<array>
-		<string>/Users/rob/dev/project_euler/euler206/euler206.xcodeproj</string>
+		<string>1CD10A99069EF8BA00B06720</string>
+		<string>D45DC23A0EFF9D3D00A54634</string>
+		<string>/Users/rob/dev/project_euler/euler_206/euler206.xcodeproj</string>
 	</array>
 	<key>WindowString</key>
 	<string>0 59 1280 719 0 0 1280 778 </string>
@@ -561,7 +553,7 @@
 								<key>PBXProjectModuleGUID</key>
 								<string>1CD0528F0623707200166675</string>
 								<key>PBXProjectModuleLabel</key>
-								<string></string>
+								<string>NumberFinder.m</string>
 								<key>StatusBarVisibility</key>
 								<true/>
 							</dict>
@@ -578,12 +570,14 @@
 							<string>218pt</string>
 						</dict>
 						<dict>
+							<key>BecomeActive</key>
+							<true/>
 							<key>ContentConfiguration</key>
 							<dict>
 								<key>PBXProjectModuleGUID</key>
 								<string>XCMainBuildResultsModuleGUID</string>
 								<key>PBXProjectModuleLabel</key>
-								<string>Build</string>
+								<string>Build Results</string>
 								<key>XCBuildResultsTrigger_Collapse</key>
 								<integer>1021</integer>
 								<key>XCBuildResultsTrigger_Open</key>
@@ -617,7 +611,7 @@
 			<key>TableOfContents</key>
 			<array>
 				<string>D45DC23A0EFF9D3D00A54634</string>
-				<string>D4204B370F017C7A00E8340C</string>
+				<string>D476866F119144500079853A</string>
 				<string>1CD0528F0623707200166675</string>
 				<string>XCMainBuildResultsModuleGUID</string>
 			</array>
@@ -659,8 +653,8 @@
 										<string>yes</string>
 										<key>sizes</key>
 										<array>
-											<string>{{0, 0}, {336, 199}}</string>
-											<string>{{336, 0}, {401, 199}}</string>
+											<string>{{0, 0}, {336, 202}}</string>
+											<string>{{336, 0}, {401, 202}}</string>
 										</array>
 									</dict>
 									<key>VerticalSplitView</key>
@@ -675,8 +669,8 @@
 										<string>yes</string>
 										<key>sizes</key>
 										<array>
-											<string>{{0, 0}, {737, 199}}</string>
-											<string>{{0, 199}, {737, 184}}</string>
+											<string>{{0, 0}, {737, 202}}</string>
+											<string>{{0, 202}, {737, 181}}</string>
 										</array>
 									</dict>
 								</dict>
@@ -709,7 +703,7 @@
 										<real>171</real>
 									</array>
 									<key>Frame</key>
-									<string>{{336, 0}, {401, 199}}</string>
+									<string>{{336, 0}, {401, 202}}</string>
 									<key>RubberWindowFrame</key>
 									<string>439 191 737 424 0 0 1280 778 </string>
 								</dict>
@@ -737,13 +731,13 @@
 			<key>TableOfContents</key>
 			<array>
 				<string>1CD10A99069EF8BA00B06720</string>
-				<string>D4204B470F0235A300E8340C</string>
+				<string>D4768670119144500079853A</string>
 				<string>1C162984064C10D400B95A72</string>
-				<string>D4204B480F0235A300E8340C</string>
-				<string>D4204B490F0235A300E8340C</string>
-				<string>D4204B4A0F0235A300E8340C</string>
-				<string>D4204B4B0F0235A300E8340C</string>
-				<string>D4204B4C0F0235A300E8340C</string>
+				<string>D4768671119144500079853A</string>
+				<string>D4768672119144500079853A</string>
+				<string>D4768673119144500079853A</string>
+				<string>D4768674119144500079853A</string>
+				<string>D4768675119144500079853A</string>
 			</array>
 			<key>ToolbarConfiguration</key>
 			<string>xcode.toolbar.config.debugV3</string>

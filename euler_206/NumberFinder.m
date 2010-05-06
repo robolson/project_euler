@@ -16,34 +16,19 @@
     return self;
 }
 
-- (NSNumber *)findTheNumber
+- (long)findTheNumber
 {
-    NSNumber *winningNumber = [NSNumber alloc];
-
     // Answer will be between 1,010,101,010 and 1,414,213,562
-    long i;
-    unsigned long long exponent;
-    for(i = 1010101010L; i < 1414213562L; i++) {
-        //if (i % 100000 == 0)
-        //    printf("%d\n", i);
-        
-        exponent = (unsigned long long)i * i;
+    long winningNumber, i;
 
-        if ([self matchesFormat:exponent]) {
-            winningNumber = [winningNumber initWithLong:i];
+    for(i = 1010101010L; i < 1414213562L; i++) {
+        //  if (i % 100000 == 0)
+        //    printf("%d\n", i);
+
+        if ([self matchesFormat2:(unsigned long long)i * i]) {
+            winningNumber = i;
             break;
         }
-    }
-    
-    return winningNumber;
-}
-
-- (NSNumber *)testMatchesFormat
-{
-    NSNumber *winningNumber = [NSNumber numberWithInt:42];
-    unsigned long long exponent = 1020304050607080900ULL;
-    if ([self matchesFormat:exponent]) {
-        NSLog(@"MATCH FOUND");
     }
     
     return winningNumber;
@@ -78,4 +63,35 @@
     return true;
 }
 
+- (BOOL)matchesFormat2:(unsigned long long)exponent
+{
+    if (exponent % 10 != 0) {
+        return false;
+    } else {
+        exponent /= 100;
+    }
+    
+    int i;
+    for(i = 9; i > 0; i--) {
+        if (exponent % 10 != i) {
+            return false;
+        } else {
+            exponent /= 100;
+        }
+    }
+    
+    return true;
+}
+
+
+- (NSNumber *)testMatchesFormat
+{
+    NSNumber *winningNumber = [NSNumber numberWithInt:42];
+    unsigned long long exponent = 1020304050607080900ULL;
+    if ([self matchesFormat:exponent]) {
+        NSLog(@"MATCH FOUND");
+    }
+    
+    return winningNumber;
+}
 @end

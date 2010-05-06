@@ -7,17 +7,18 @@
 #import "NumberFinder.h"
 
 int main (int argc, const char * argv[]) {
-    NSAutoreleasePool * pool = [[NSAutoreleasePool alloc] init];
+    NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
     
     NumberFinder *finder = [[NumberFinder alloc] init];
-    NSNumber *answer = [finder findTheNumber];
-    //NSNumber *answer = [finder testMatchesFormat];
+    NSNumber *answer = [NSNumber numberWithLong:[finder findTheNumber]];
     
-    NSLog(@"answer: %@", answer);
+    //if ([answer longValue] == NULL) {
+    //    NSLog(@"No answer was found!");
+    //} else {
+        NSLog(@"answer: %@", answer);
+    //}
     
     [finder release];
-    [answer release];
-    
     [pool drain];
     return 0;
 }

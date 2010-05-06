@@ -4,8 +4,9 @@
     //char* numsArray;
 }
 
-- (NSNumber *)findTheNumber;
-- (NSNumber *)testMatchesFormat;
+- (long)findTheNumber;
 - (BOOL)matchesFormat:(unsigned long long)exponent;
+- (BOOL)matchesFormat2:(unsigned long long)exponent;
+- (NSNumber *)testMatchesFormat;
 
 @end
