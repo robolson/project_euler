@@ -1,5 +1,5 @@
 #!/usr/bin/env ruby
-# INCOMPLETE: Program runs for hours without finding a solution
+# UNSOLVED: Program runs for hours without finding a solution
 require 'mathn'
 
 def resilience denominator
